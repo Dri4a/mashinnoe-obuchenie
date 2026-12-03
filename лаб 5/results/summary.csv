@@ -1,0 +1,2 @@
+﻿samples,original_features,encoded_features,missing_cells,numeric_features,categorical_features,reference_classes,selected_algorithm,selected_parameters,silhouette,ARI,AMI,clusters,noise_fraction,pca_variance_2d
+76,45,157,22,3,42,12,DBSCAN,"eps=4.009, min_samples=8",0.3583624575959077,0.27164270176675925,0.38746499081317537,2,0.3157894736842105,0.43416832939600747

@@ -1,0 +1,30 @@
+{
+  "dataset": "CIFAR-10",
+  "dataset_choice": "chosen by student; variant mapping unavailable",
+  "train_size": 45000,
+  "validation_size": 5000,
+  "test_size": 10000,
+  "seed": 42,
+  "batch_size": 128,
+  "epochs_requested": 15,
+  "epochs_completed": 15,
+  "best_epoch": 13,
+  "test_loss": 0.800133228302002,
+  "test_accuracy": 0.7258999943733215,
+  "test_correct": 7259,
+  "training_seconds": 293.53,
+  "parameters": 122570,
+  "keras": "3.12.0",
+  "classes": [
+    "самолёт",
+    "автомобиль",
+    "птица",
+    "кошка",
+    "олень",
+    "собака",
+    "лягушка",
+    "лошадь",
+    "корабль",
+    "грузовик"
+  ]
+}

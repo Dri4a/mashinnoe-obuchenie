@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+.vscode/
+~$*
+/лаб 6/data/
